@@ -55,6 +55,7 @@ public void WarmupCache(string[] urls)
 ```csharp
 public async Task ChargeAsync(decimal amount, CancellationToken ct)
 {
+    // _throttler это SemaphoreSlim
     try
     {
         await _throttler.WaitAsync(ct);
